@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="app.css">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/6745bc1411.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Search Box -->
+    <div class="header">
+        <div class="search-box">
+            <input type="text" placeholder="Enter your location" class="input-box">
+            <button id="searchBtn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- City Not Found Message -->
+    <div class="location" style="display:none;">
+        <h2>Sorry, City not found!</h2>
+    </div>
+
+    <!-- Weather Body -->
+    <div class="weather-body">
+
+        <img src="https://up.yimg.com/ib/th/id/OIP.AzzEEAL-K2VEvO0fzwW5sgHaHa?pid=Api&rs=1&c=1&qlt=95&w=113&h=113"
+             alt="weather-img" class="weather-img">
+
+        <div class="weather-box">
+            <p class="temperature">0<sup>°C</sup></p>
+            <p class="description">Light Rain</p>
+        </div>
+
+    </div>
+
+    <!-- Weather Details -->
+    <div class="weather-details">
+
+        <div class="humidity">
+            <i class="fa-solid fa-droplet"></i>
+            <div class="text">
+                <span id="humidity">45%</span>
+                <p>Humidity</p>
+            </div>
+        </div>
+
+        <div class="wind">
+            <i class="fa-solid fa-wind"></i>
+            <div class="text">
+                <span id="wind-speed">12 km/hr</span>
+                <p>Wind Speed</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
